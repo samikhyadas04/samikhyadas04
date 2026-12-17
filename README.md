@@ -1,15 +1,10 @@
-# 👋 Hi, I'm Samikhya Das
+👋 Hi, I'm Samikhya Das
+
+<h3 align="center">CSE Undergraduate at IIIT Bhubaneswar</h3>
 
 
-##  About Me
 
-* 🎓 B.Tech CSE student at **IIIT Bhubaneswar**
-* 💻 Interested in **Backend Development & Agentic AI**
-* 🧠 Strengthening my skills in **DSA & Problem Solving**
-* 🚀 Building projects to turn ideas into real-world applications
-* 🤝 Open to collaborations, projects and open-source opportunities
 
----
 
 ## 💻 Tech Stack
 
