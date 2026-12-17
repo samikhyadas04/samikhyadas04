@@ -1,7 +1,6 @@
-👋 Hi, I'm Samikhya Das
+<h1 align="center">👋 Hi, I'm Samikhya Das</h1>
 
-<h3 align="center">CSE Undergraduate at IIIT Bhubaneswar</h3>
-
+<h3 align="center">CSE undergrad at IIIT BBSR</h3>
 
 
 
